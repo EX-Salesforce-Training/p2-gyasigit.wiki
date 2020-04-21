@@ -8,4 +8,6 @@ My Task Lists as it stands is just to make the basic setup for inputs and output
 *Make something that can display 4 answers 
 *Stylize these points make them look presentable. 
 
+Hopefully nothing longer than a day of work (8 hours)
+
 *Make a basic display page. That will output questions and have the space for 4 choices which will then display what the correct answer actually is either by lighting up or displaying another componenet itself. 
