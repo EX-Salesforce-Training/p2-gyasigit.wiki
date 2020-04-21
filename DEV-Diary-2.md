@@ -1,0 +1,1 @@
+After a bit more thought I have begun to flesh out that I would like to do a website that is centered around quizzes. I want to ensure that the user has a choice of what quiz they can do as well as an interesting arary of questions. 
