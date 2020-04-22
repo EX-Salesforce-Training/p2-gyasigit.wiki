@@ -1,0 +1,5 @@
+I managed to finish the outer design of my quiz layout. And the outer layout. I think that this will still need a few colour touchups to match my overall community theme. My goal for today is to hook up the JavaScript buttons. I also have a much clearer story about the platform that I would like to make. 
+
+I am imaging the skin and bones of this communnity being like a Salesforce for teachers. At the most basic it allows teachers to access quizzes and ways to test their students. Hopefully it will allow teachers as well as the students to interact with the content. While at the moment the content won't be as personalized as I would like to dream I think that I can do an approximation. 
+
+So today I will try to finish my last design touchups to my community. Next I will try to start getting the javascript handlers and apex controllers set up. 
